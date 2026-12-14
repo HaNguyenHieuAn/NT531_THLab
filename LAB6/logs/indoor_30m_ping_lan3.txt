@@ -1,0 +1,27 @@
+
+Pinging 192.168.137.190 with 32 bytes of data:
+Reply from 192.168.137.190: bytes=32 time=20ms TTL=128
+Reply from 192.168.137.190: bytes=32 time=44ms TTL=128
+Reply from 192.168.137.190: bytes=32 time=384ms TTL=128
+Reply from 192.168.137.190: bytes=32 time=187ms TTL=128
+Reply from 192.168.137.190: bytes=32 time=1011ms TTL=128
+Reply from 192.168.137.190: bytes=32 time=313ms TTL=128
+Reply from 192.168.137.190: bytes=32 time=519ms TTL=128
+Reply from 192.168.137.190: bytes=32 time=1155ms TTL=128
+Reply from 192.168.137.190: bytes=32 time=258ms TTL=128
+Reply from 192.168.137.190: bytes=32 time=110ms TTL=128
+Reply from 192.168.137.190: bytes=32 time=233ms TTL=128
+Reply from 192.168.137.190: bytes=32 time=1160ms TTL=128
+Reply from 192.168.137.190: bytes=32 time=59ms TTL=128
+Reply from 192.168.137.190: bytes=32 time=69ms TTL=128
+Reply from 192.168.137.190: bytes=32 time=602ms TTL=128
+Reply from 192.168.137.190: bytes=32 time=195ms TTL=128
+Reply from 192.168.137.190: bytes=32 time=147ms TTL=128
+Reply from 192.168.137.190: bytes=32 time=646ms TTL=128
+Reply from 192.168.137.190: bytes=32 time=44ms TTL=128
+Reply from 192.168.137.190: bytes=32 time=149ms TTL=128
+
+Ping statistics for 192.168.137.190:
+    Packets: Sent = 20, Received = 20, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 20ms, Maximum = 1160ms, Average = 365ms

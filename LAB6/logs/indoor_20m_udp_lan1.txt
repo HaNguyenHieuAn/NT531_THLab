@@ -1,0 +1,19 @@
+Connecting to host 192.168.137.190, port 5201
+[  4] local 192.168.137.99 port 61334 connected to 192.168.137.190 port 5201
+[ ID] Interval           Transfer     Bitrate         Total Datagrams
+[  4]   0.00-1.00   sec  2.38 MBytes  19.9 Mbits/sec  1713  
+[  4]   1.00-2.01   sec  1.53 MBytes  12.7 Mbits/sec  1096  
+[  4]   2.01-3.01   sec  1.82 MBytes  15.2 Mbits/sec  1310  
+[  4]   3.01-4.01   sec  1.01 MBytes  8.43 Mbits/sec  723  
+[  4]   4.01-5.01   sec   951 KBytes  7.79 Mbits/sec  667  
+[  4]   5.01-6.02   sec  1014 KBytes  8.30 Mbits/sec  711  
+[  4]   6.02-7.00   sec  1.02 MBytes  8.68 Mbits/sec  732  
+[  4]   7.00-8.00   sec  1.07 MBytes  8.93 Mbits/sec  767  
+[  4]   8.00-9.01   sec   944 KBytes  7.68 Mbits/sec  662  
+[  4]   9.01-10.00  sec  1.01 MBytes  8.57 Mbits/sec  728  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  4]   0.00-10.00  sec  12.7 MBytes  10.6 Mbits/sec  0.000 ms  0/9109 (0%)  sender
+[  4]   0.00-12.73  sec  7.43 MBytes  4.90 Mbits/sec  7.858 ms  3958/9069 (44%)  receiver
+
+iperf Done.

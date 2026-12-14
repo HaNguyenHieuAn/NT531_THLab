@@ -1,0 +1,19 @@
+# Nested duplicate git repositories
+NT531.TH/
+RepoTH/
+
+# Oversized capture file (>100 MB GitHub limit)
+LAB6/olsr_lab6.pcapng
+
+# Earlier Lab 6 report draft (superseded by HaNguyenHieuAn_24520043_Lab6_Report_Completed.docx)
+LAB6/HaNguyenHieuAn_24520043_Lab6_Report.docx
+
+# Office lock & temporary files
+~$*
+*.tmp
+
+# OS & Python cache
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]

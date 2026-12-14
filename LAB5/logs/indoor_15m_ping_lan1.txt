@@ -1,0 +1,27 @@
+
+Pinging 192.168.137.1 with 32 bytes of data:
+Reply from 192.168.137.1: bytes=32 time=26ms TTL=128
+Reply from 192.168.137.1: bytes=32 time=5ms TTL=128
+Reply from 192.168.137.1: bytes=32 time=5ms TTL=128
+Reply from 192.168.137.1: bytes=32 time=148ms TTL=128
+Reply from 192.168.137.1: bytes=32 time=112ms TTL=128
+Reply from 192.168.137.1: bytes=32 time=83ms TTL=128
+Reply from 192.168.137.1: bytes=32 time=46ms TTL=128
+Reply from 192.168.137.1: bytes=32 time=59ms TTL=128
+Reply from 192.168.137.1: bytes=32 time=15ms TTL=128
+Reply from 192.168.137.1: bytes=32 time=6ms TTL=128
+Reply from 192.168.137.1: bytes=32 time=6ms TTL=128
+Reply from 192.168.137.1: bytes=32 time=11ms TTL=128
+Reply from 192.168.137.1: bytes=32 time=145ms TTL=128
+Reply from 192.168.137.1: bytes=32 time=81ms TTL=128
+Reply from 192.168.137.1: bytes=32 time=82ms TTL=128
+Reply from 192.168.137.1: bytes=32 time=41ms TTL=128
+Reply from 192.168.137.1: bytes=32 time=14ms TTL=128
+Reply from 192.168.137.1: bytes=32 time=6ms TTL=128
+Reply from 192.168.137.1: bytes=32 time=15ms TTL=128
+Reply from 192.168.137.1: bytes=32 time=15ms TTL=128
+
+Ping statistics for 192.168.137.1:
+    Packets: Sent = 20, Received = 20, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 5ms, Maximum = 148ms, Average = 46ms
